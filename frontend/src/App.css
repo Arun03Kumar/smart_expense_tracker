@@ -1,0 +1,30 @@
+.container {
+  width: 600px;
+  margin: auto;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card {
+  border: 1px solid black;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.analytics {
+  margin: 20px 0;
+}
+
+.analytics p {
+  margin: 5px 0;
+}
